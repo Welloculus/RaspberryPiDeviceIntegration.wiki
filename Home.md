@@ -3,9 +3,13 @@ Welcome to the RaspberryPiDeviceIntegration wiki!
 # How to install Operating system in Raspberry Pi (Raspberry Pi Device setup process while using first time)
 
 Before following these process, You need to follow below process.
+
 -> We recommend using an SD card with at least minimum capacity of 8GB.
+
 -> We need NOOBS software to install Operating system in raspberry Pi. Basically NOOBS is a Operating system installer. 
+
 -> You can directly download NOOBS. [Click Here](https://www.raspberrypi.org/downloads/noobs/)
+
 -> Extract the files from zip.
 
 ### Step 1: Format Your SD Card
